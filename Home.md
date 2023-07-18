@@ -1,4 +1,4 @@
-** BANK MANAGEMENT SYSTEM**
+# ** BANK MANAGEMENT SYSTEM**
 
 This project uses Python and MySQL to create a bank management system.
 * To create a bank management system using MySQL and python for managing accounts efficiently.  
